@@ -1,0 +1,217 @@
+{
+  "schema": "tech-brief-v1",
+  "date": "2026-11-30",
+  "revision": 1,
+  "updateMode": "hourly",
+  "editionAt": "2026-11-30T00:00:00+08:00",
+  "preparedAt": "2026-11-30T00:04:24.561602+08:00",
+  "techStatus": "complete",
+  "taiwanStockStatus": "ready",
+  "selectionNote": "科技區納入近六小時技嘉GB300重訊、越南半導體封測與斗山CCL擴產，並補入24小時內DRAM缺貨及聯發科TPU傳聞。",
+  "taiwanStockSelectionNote": "台股與總經區納入近24小時工商協進會能源訴求、ING美國301關稅、安聯台股築底展望、荷姆茲危機與美國黑五網購。",
+  "news": [
+    {
+      "eventId": "gigabyte-gb300-malaysia-export-compliance-20261129",
+      "category": "台股電子股",
+      "title": "技嘉澄清GB300去年底合法銷往馬來西亞",
+      "points": [
+        "彭博追查指上海兩企業以GB300與GB200伺服器作貸款抵押。",
+        "技嘉29日重訊澄清該序號為2025年底銷往馬國的樣本機。\n• 公司稱已取得出口許可，美國東南亞新規對庫存與業績無影響。"
+      ],
+      "eventDate": "2026-11-29",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6674944",
+          "publishedAt": "2026-11-29T15:16:47.000Z",
+          "retrievedAt": "2026-11-30T00:01:15.708005+08:00",
+          "verificationNote": "已讀完整原文並核對技嘉重訊序號來源與合規說明。"
+        }
+      ],
+      "why": "合規審查趨嚴，AI伺服器代工廠須配合客戶補辦出口許可。"
+    },
+    {
+      "eventId": "geleximco-chery-vietnam-osat-hung-yen-20261129",
+      "category": "半導體科技",
+      "title": "Geleximco攜奇瑞建越南封測廠拚2028年投產",
+      "points": [
+        "興安省29日公布興富工業區封測一期動工，投資約7,500萬美元。",
+        "新廠設計年產能近2億件，預計2028年2月正式投產。\n• 產品鎖定車用與電網功率分離式元件、IGBT及碳化矽模組。"
+      ],
+      "eventDate": "2026-11-29",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6674916",
+          "publishedAt": "2026-11-29T13:00:05.000Z",
+          "retrievedAt": "2026-11-30T00:01:16.739891+08:00",
+          "verificationNote": "已讀優分析轉載完整原文並核對投資額、產能與產品項目。"
+        }
+      ],
+      "why": "越南功率半導體封測產能擴張，分流車用與工業元件供應。"
+    },
+    {
+      "eventId": "doosan-ccl-expansion-530b-krw-loan-20261129",
+      "category": "其他科技",
+      "title": "斗山高階CCL擴產獲5,300億韓元貸款",
+      "points": [
+        "南韓國民成長基金29日核准向斗山提供5,300億韓元貸款。",
+        "資金將用於曾坪、金泉及金堤三座工廠擴設備與龍仁研發中心。\n• 金堤案已規劃建置AI資料中心用光模組CCL產線。"
+      ],
+      "eventDate": "2026-11-29",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6674915",
+          "publishedAt": "2026-11-29T13:00:05.000Z",
+          "retrievedAt": "2026-11-30T00:01:17.390906+08:00",
+          "verificationNote": "已讀完整原文，區分本次5,300億韓元貸款與9月資本支出。"
+        }
+      ],
+      "why": "韓系高階CCL與AI光模組板材擴產，加劇中長期規格競爭。"
+    },
+    {
+      "eventId": "dram-shortage-ebay-spot-broker-20261129",
+      "category": "半導體科技",
+      "title": "手機DRAM庫存耗盡小廠轉向掮客與eBay尋貨",
+      "points": [
+        "華爾街日報指Framework因供應商退約下調部分筆電記憶體規格。",
+        "業者Purism向數百家掮客詢價並在eBay零星採購5至12件現貨。\n• Counterpoint估LPDDR續漲，今年手機出貨年減13.9%。"
+      ],
+      "eventDate": "2026-11-29",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6674832",
+          "publishedAt": "2026-11-29T08:00:30.000Z",
+          "retrievedAt": "2026-11-30T00:01:18.695272+08:00",
+          "verificationNote": "已讀優分析轉載完整原文並核對IDC與Counterpoint數據。"
+        }
+      ],
+      "why": "記憶體配額緊縮推升手機成本，低階機種出貨首當其衝。"
+    },
+    {
+      "eventId": "google-tpu10-hbm5-mediatek-rumor-20261128",
+      "category": "台股電子股",
+      "title": "Google第10代TPU傳採客製HBM5聯發科列候選",
+      "points": [
+        "韓媒指聯發科為Google第10代TPU的HBM5底層晶片設計候選。",
+        "路線圖將英特爾EMIB-T列訓練版封裝，推論版仍列台積CoWoS。\n• Google與聯發科均未證實分工，正式產品目前僅公布至第8代。"
+      ],
+      "eventDate": "2026-11-28",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6674598",
+          "publishedAt": "2026-11-28T15:30:03.000Z",
+          "retrievedAt": "2026-11-30T00:01:39.660474+08:00",
+          "verificationNote": "已讀完整原文；韓媒與路線圖屬未證實預估，已於摘要註明。"
+        }
+      ],
+      "why": "ASIC設計商若切入HBM底層邏輯晶片，可擴大AI單機產值。"
+    }
+  ],
+  "taiwanStockNews": [
+    {
+      "eventId": "cnaic-post-election-energy-economy-20261129",
+      "category": "臺灣經濟",
+      "title": "大選與公投落幕工商協進會籲調整能源配比",
+      "points": [
+        "公投第22案廢除非核家園通過，吳東亮籲務實調整能源配比。",
+        "工商界盼中央與地方打破政黨藩籬，加速土地與水電設施落地。\n• 對美301報告15%不疊加建議稅率，籲政府續溝通確保落地。"
+      ],
+      "eventDate": "2026-11-29",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6674867",
+          "publishedAt": "2026-11-29T10:01:09.000Z",
+          "retrievedAt": "2026-11-30T00:01:17.782512+08:00",
+          "verificationNote": "已讀完整原文並核對公投第22案與美301建議稅率內容。"
+        }
+      ],
+      "why": "若能源與水電法制順利配套，有助台灣半導體與AI投資落地。"
+    },
+    {
+      "eventId": "ing-us-tariff-protectionism-301-232-20261129",
+      "category": "全球總經",
+      "title": "ING示警美國301與232關稅保護主義難逆轉",
+      "points": [
+        "美方擬就產能過剩對16國祭301新關稅，涵蓋鋼鐵半導體電池。",
+        "9月美國全體進口有效關稅率達6.8%，中國約21%、歐盟6.6%。\n• ING指即便司法或國會施壓，白宮仍可換用其他法源維持壁壘。"
+      ],
+      "eventDate": "2026-11-29",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6674590",
+          "publishedAt": "2026-11-29T08:10:02.000Z",
+          "retrievedAt": "2026-11-30T00:01:18.320420+08:00",
+          "verificationNote": "已讀完整原文並核對301、232條款及9月有效關稅率。"
+        }
+      ],
+      "why": "美國關稅法源具替代性，台灣出口與半導體鏈仍須因應合規風險。"
+    },
+    {
+      "eventId": "allianz-tw-stock-bottoming-msci-nfp-20261129",
+      "category": "法人觀點",
+      "title": "安聯看台股進入築底期緊盯MSCI與美國非農",
+      "points": [
+        "安聯投信指台股急跌強彈後進入高檔震盪與築底階段。",
+        "本周聚焦MSCI季度調整、美國非農就業與Fed 12月利率預期。\n• 市場嚴審AI資本支出獲利兌現，選股應重營收與現金流。"
+      ],
+      "eventDate": "2026-11-29",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6674738",
+          "publishedAt": "2026-11-29T03:59:28.000Z",
+          "retrievedAt": "2026-11-30T00:01:35.807454+08:00",
+          "verificationNote": "已讀完整原文並核對安聯投信對本周三大變數之觀點。"
+        }
+      ],
+      "why": "MSCI調整與美就業數據牽動外資動向，高估值AI股波動加劇。"
+    },
+    {
+      "eventId": "strait-of-hormuz-shipping-crisis-20261129",
+      "category": "全球總經",
+      "title": "美軍封鎖與伊朗二次打擊荷姆茲海峽難復常",
+      "points": [
+        "美軍26日擊中突破封鎖帛琉籍散貨船，累計對6船動武、攔158船。",
+        "伊朗過去兩月對至少6船發動二次打擊，28日凌晨再傳兩油輪觸雷。\n• 10月進波斯灣船舶237艘次仍遠低戰前，風險顧問稱難復常。"
+      ],
+      "eventDate": "2026-11-28",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6674588",
+          "publishedAt": "2026-11-28T23:00:10.000Z",
+          "retrievedAt": "2026-11-30T00:01:38.694999+08:00",
+          "verificationNote": "已讀完整原文並核對美軍攔截艘數與10月波斯灣過境數據。"
+        }
+      ],
+      "why": "能源航運長期受阻支撐油價與運價風險，增添全球通膨壓力。"
+    },
+    {
+      "eventId": "us-black-friday-online-sales-131b-20261128",
+      "category": "全球總經",
+      "title": "美國黑五網購達131億美元年增11.1%優預期",
+      "points": [
+        "Adobe統計美國黑五網購達131億美元、年增11.1%，高於原估。",
+        "感恩節當日網購71億美元，遊戲、電子產品與玩具買氣突出。\n• Adobe估11月30日網購星期一可達151億美元、年增6.2%。"
+      ],
+      "eventDate": "2026-11-28",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6674594",
+          "publishedAt": "2026-11-28T15:00:07.000Z",
+          "retrievedAt": "2026-11-30T00:01:40.865505+08:00",
+          "verificationNote": "已讀優分析轉載完整原文並核對Adobe統計與預估數據。"
+        }
+      ],
+      "why": "消費電子年底促銷動能穩健，但折扣對零售商毛利影響待觀察。"
+    }
+  ],
+  "publishedAt": "2026-11-29T16:06:52.025168+00:00"
+}
