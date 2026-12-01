@@ -3,13 +3,13 @@
   "mode": "latest10",
   "issues": [
     {
-      "date": "2026-12-01",
-      "revision": 19,
-      "publishedAt": "2026-12-01T10:35:42.895968+00:00",
-      "path": "briefs/2026-12-01/r19.json",
-      "sha256": "17f7c52435749ff22943f80a51a6b7eb0f9a49300bea9bc8488acf7884ef9772",
+      "date": "2026-12-02",
+      "revision": 1,
+      "publishedAt": "2026-12-01T16:37:58.810263+00:00",
+      "path": "briefs/2026-12-02/r1.json",
+      "sha256": "b0c5751cb60322483f2cf968d17358a8b50cbb2fa3d5dad22477012d10365e1b",
       "updateMode": "hourly",
-      "editionAt": "2026-12-01T18:00:00+08:00"
+      "editionAt": "2026-12-02T00:00:00+08:00"
     }
   ]
 }
