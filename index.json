@@ -4,12 +4,12 @@
   "issues": [
     {
       "date": "2026-12-02",
-      "revision": 1,
-      "publishedAt": "2026-12-01T16:37:58.810263+00:00",
-      "path": "briefs/2026-12-02/r1.json",
-      "sha256": "b0c5751cb60322483f2cf968d17358a8b50cbb2fa3d5dad22477012d10365e1b",
+      "revision": 19,
+      "publishedAt": "2026-12-02T10:09:30.099558+00:00",
+      "path": "briefs/2026-12-02/r19.json",
+      "sha256": "4d52d769178e8dd729017bb24a5e745882a35993954b21570f8c6c1db35e908b",
       "updateMode": "hourly",
-      "editionAt": "2026-12-02T00:00:00+08:00"
+      "editionAt": "2026-12-02T18:00:00+08:00"
     }
   ]
 }
