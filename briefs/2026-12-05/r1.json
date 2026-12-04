@@ -1,0 +1,217 @@
+{
+  "schema": "tech-brief-v1",
+  "date": "2026-12-05",
+  "revision": 1,
+  "updateMode": "hourly",
+  "editionAt": "2026-12-05T00:00:00+08:00",
+  "preparedAt": "2026-12-05T00:03:00+08:00",
+  "techStatus": "complete",
+  "taiwanStockStatus": "ready",
+  "selectionNote": "科技區選取5則最新AI與半導體要聞：Solidigm放棄紐約NAND廠、AI Token用量增44倍但支出持平、神盾收購創星95%股權、Q3全球NAND營收創高及鴻海租鈺德華亞廠。",
+  "taiwanStockSelectionNote": "台股與總經區選取5則鉅亨網最新總經與產業要聞：美國11月非農意外減少6千人、OECD上修明年全球GDP至3.3%、美國綠電規劃105GW僅17GW動工、德國PC零售買氣保守及台印直航觀光商談。",
+  "news": [
+    {
+      "eventId": "solidigm-drops-ny-nand-fabs-dalian-permit-20261205",
+      "category": "半導體科技",
+      "title": "SK海力士旗下Solidigm放棄紐約NAND設廠，大連擴產許可未到手",
+      "points": [
+        "紐約州政府證實Solidigm不再考慮在該州興建兩座NAND廠。",
+        "原計畫以大連廠擴產收益支應450億美元投資，但設備許可未獲批。\n• 印第安納州逾40億美元HBM先進封裝廠仍如期推動，2029年供應。"
+      ],
+      "eventDate": "2026-12-04",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6680825",
+          "publishedAt": "2026-12-04T13:30:04.000Z",
+          "retrievedAt": "2026-12-05T00:01:43.720540+08:00",
+          "verificationNote": "已讀完整原文並核對450億美元紐約案撤回與大連廠設備許可卡關。"
+        }
+      ],
+      "why": "美國對中設備出口管制牽動韓廠全球NAND產能擴張布局"
+    },
+    {
+      "eventId": "openrouter-ai-token-44x-flat-spend-20261205",
+      "category": "其他科技",
+      "title": "AI推論Token用量增至年初44倍，OpenRouter支出10月來近持平",
+      "points": [
+        "OpenRouter付費Token用量達年初44倍，單價跌83%。",
+        "需求價格彈性降至1.2，10月初至11月中旬平台付費支出近乎持平。\n• 前1%高支出企業貢獻OpenAI與Anthropic八成收入。"
+      ],
+      "eventDate": "2026-12-04",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6680817",
+          "publishedAt": "2026-12-04T13:00:54.000Z",
+          "retrievedAt": "2026-12-05T00:01:44.952328+08:00",
+          "verificationNote": "已讀完整原文並核對44倍用量、83%降價與Ramp企業集中度數據。"
+        }
+      ],
+      "why": "推論降價推升用量但營收彈性趨緩，AI商業化高度集中大客戶"
+    },
+    {
+      "eventId": "egistec-acquire-95pct-memory-logic-die-20261205",
+      "category": "台股電子股",
+      "title": "神盾擬收購創星電路設計95%股權，搶攻Memory Logic Die市場",
+      "points": [
+        "神盾透過換股取得38%及現金收購57%，合計取得創星95%股權。",
+        "創星具NAND控制與硬體安全能力，暫訂明年2月交割。\n• 神盾將整合安國與乾瞻IP資源，開發AI、HPC與Chiplet產品。"
+      ],
+      "eventDate": "2026-12-04",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6680686",
+          "publishedAt": "2026-12-04T12:52:13.000Z",
+          "retrievedAt": "2026-12-05T00:01:46.368412+08:00",
+          "verificationNote": "已讀完整原文並核對38%換股與57%現金收購合計95%股權細節。"
+        }
+      ],
+      "why": "台廠IC設計透過併購串聯IP與記憶體控制器，切入AI運算平台"
+    },
+    {
+      "eventId": "nand-q3-rev-up-23pct-enterprise-ssd-20261205",
+      "category": "半導體科技",
+      "title": "Q3全球NAND營收季增23%創高，AI帶旺企業SSD、鎧俠看淡PC",
+      "points": [
+        "Q3全球NAND營收季增23%創高，平均售價上漲16%。",
+        "三星市占28%居首，SK海力士19%居次，鎧俠季增40%升至15%。\n• 鎧俠明年產能已全數分配，預期PC用NAND需求仍下滑。"
+      ],
+      "eventDate": "2026-12-04",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6680750",
+          "publishedAt": "2026-12-04T12:00:30.000Z",
+          "retrievedAt": "2026-12-05T00:02:01.640021+08:00",
+          "verificationNote": "已讀完整原文並核對Q3營收季增23%與三大廠市占率排名。"
+        }
+      ],
+      "why": "企業級SSD推升記憶體廠獲利，但高價恐持續壓抑PC終端需求"
+    },
+    {
+      "eventId": "foxconn-lease-ritek-huaya-ai-capacity-20261205",
+      "category": "台股電子股",
+      "title": "鴻海承租鈺德桃園華亞廠房，擴大在台AI伺服器產能布局",
+      "points": [
+        "鴻海向鈺德承租桃園龜山華亞廠房約7,486坪，租期5年。",
+        "使用權資產交易金額3.87億元、租金總額約4.25億元。\n• 鈺德同步向錸德承租湖口廠房，配合部分生產部門搬遷營運規劃。"
+      ],
+      "eventDate": "2026-12-04",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6680689",
+          "publishedAt": "2026-12-04T12:17:31.000Z",
+          "retrievedAt": "2026-12-05T00:01:48.440182+08:00",
+          "verificationNote": "已讀完整原文並核對7,486坪承租面積與3.87億元使用權資產金額。"
+        }
+      ],
+      "why": "鴻海持續擴充台灣桃園AI伺服器產線，強化區域製造彈性"
+    }
+  ],
+  "taiwanStockNews": [
+    {
+      "eventId": "us-nov-nonfarm-payrolls-minus-6k-unemp-4pct-20261205",
+      "category": "全球總經",
+      "title": "美國11月非農意外減少6,000人、前兩月下修7.8萬人，失業率降至4%",
+      "points": [
+        "美11月非農就業減少6,000人，遠遜市場預估的增加9萬人。",
+        "9月與10月新增就業合計下修7.8萬人，11月失業率降至4.0%。\n• 製造業增1.3萬人、半導體增3,000人，民間時薪年增3.0%。"
+      ],
+      "eventDate": "2026-12-04",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6680910",
+          "publishedAt": "2026-12-04T15:01:24.000Z",
+          "retrievedAt": "2026-12-05T00:01:43.381564+08:00",
+          "verificationNote": "已讀完整原文並核對11月非農減6,000人與失業率4.0%數據。"
+        }
+      ],
+      "why": "就業轉弱但失業率下降，增添Fed利率決策變數"
+    },
+    {
+      "eventId": "oecd-2027-global-gdp-33pct-ai-bubble-risk-20261205",
+      "category": "全球總經",
+      "title": "OECD上修明年全球經濟成長率至3.3%，警示AI泡沫與地緣風險",
+      "points": [
+        "OECD上修明年全球成長至3.3%，美國2.4%、印度6.9%。",
+        "AI投資與跨國貿易推升動能，但企業估值偏高且循環融資不透明。\n• 若股市劇烈修正且高油價延續，明年全球成長恐削減0.7個百分點。"
+      ],
+      "eventDate": "2026-12-04",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6680676",
+          "publishedAt": "2026-12-04T12:10:09.000Z",
+          "retrievedAt": "2026-12-05T00:01:48.795667+08:00",
+          "verificationNote": "已讀完整原文並核對OECD對2027全球及美印中歐日成長率預測。"
+        }
+      ],
+      "why": "AI資本支出支撐全球景氣，但高估值與融資風險考驗金融穩定"
+    },
+    {
+      "eventId": "us-105gw-wind-solar-planned-17gw-under-const-20261205",
+      "category": "全球總經",
+      "title": "美國大型開發商規劃新增105GW風電與太陽能，已動工僅17GW",
+      "points": [
+        "美電力商規劃至2030年新增逾105GW綠電，目前已動工僅17GW。",
+        "太陽能74.5GW、風電30.7GW，NextEra居首。\n• 資料中心推升用電但併網緩慢，RWE同步納入天然氣發電方案。"
+      ],
+      "eventDate": "2026-12-04",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6680751",
+          "publishedAt": "2026-12-04T12:00:30.000Z",
+          "retrievedAt": "2026-12-05T00:01:49.980309+08:00",
+          "verificationNote": "已讀完整原文並核對105GW規劃量與17GW已動工比例。"
+        }
+      ],
+      "why": "AI資料中心用電需求強勁，電網併網瓶頸帶動多元電力配置"
+    },
+    {
+      "eventId": "germany-electronics-retailers-gloomy-xmas-pc-20261205",
+      "category": "全球總經",
+      "title": "德國逾半消費電子零售商看淡耶誕旺季，電腦實質銷售連兩月下滑",
+      "points": [
+        "德國每百家消費電子零售商有56家看淡耶誕檔期。",
+        "德國10月電腦專賣店扣除物價後實質銷售年減4.3%，連兩月下滑。\n• 歐洲Q3 PC銷量年減8.2%，記憶體漲價推升售價兩成。"
+      ],
+      "eventDate": "2026-12-04",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6680749",
+          "publishedAt": "2026-12-04T12:00:29.000Z",
+          "retrievedAt": "2026-12-05T00:02:02.015374+08:00",
+          "verificationNote": "已讀完整原文並核對ifo調查56%看淡與Q3歐洲PC銷量減8.2%。"
+        }
+      ],
+      "why": "記憶體漲價墊高終端售價，歐洲消費性PC與筆電買氣承壓"
+    },
+    {
+      "eventId": "taiwan-india-tourism-60-firms-eva-delhi-20261205",
+      "category": "臺灣經濟",
+      "title": "長榮航開闢德里直航，台印度近60家觀光業者商談開拓來台客源",
+      "points": [
+        "長榮航空12月起開闢德里直航台北航線，每週提供5班服務。",
+        "觀光署邀印度27家主力業者與台灣近60個單位進行商務媒合。\n• 前10月印度來台旅客達41,624人次，年增10.17%。"
+      ],
+      "eventDate": "2026-12-04",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6677195",
+          "publishedAt": "2026-12-04T12:44:21.000Z",
+          "retrievedAt": "2026-12-05T00:01:46.644947+08:00",
+          "verificationNote": "已讀完整原文並核對每週5班直航與前10月印度旅客年增10.17%。"
+        }
+      ],
+      "why": "無直接產業影響"
+    }
+  ],
+  "publishedAt": "2026-12-04T16:05:04.331847+00:00"
+}
