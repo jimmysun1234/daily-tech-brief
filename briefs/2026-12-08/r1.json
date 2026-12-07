@@ -1,0 +1,217 @@
+{
+  "schema": "tech-brief-v1",
+  "date": "2026-12-08",
+  "revision": 1,
+  "updateMode": "hourly",
+  "editionAt": "2026-12-08T00:00:00+08:00",
+  "preparedAt": "2026-12-08T00:03:20+08:00",
+  "techStatus": "complete",
+  "taiwanStockStatus": "ready",
+  "selectionNote": "科技區選取5則最新科技、台股電子股、半導體設備、地熱電力與後量子資安要聞：穎崴11月營收11.75億元創同期高、三星今年二度調漲DDR5 IC載板採購價約15%、荷蘭貿易部長急赴華府力阻MATCH法案擴大管制ASML、Ormat簽約評估最高1GW地熱電廠供鄰地AI機房，以及AI破密疑慮引發Coinbase紅色警戒與幣安遷移150億美元比特幣。",
+  "taiwanStockSelectionNote": "台股與總經區選取5則鉅亨網台股大盤、外資流向、市場展望、空運與美國總經要聞：台股7日重挫2,077點且11月底本益比已下滑近兩成、IIF統計11月外資淨流出台股近320億美元、台灣投資趨勢論壇張錫看AI進入檢驗期與20倍本益比上看6萬點、11月全球空運價年漲逾三成受台灣輸美AI伺服器搶艙帶動，以及美11月非農減6千人仍難阻Fed本周升息。",
+  "news": [
+    {
+      "eventId": "winway-nov-rev-1175b-semicon-japan-20261207",
+      "category": "台股電子股",
+      "title": "穎崴11月營收11.75億元創同期新高，AI與HPC推升測試介面拉貨",
+      "points": [
+        "11月營收月增6.17%、年增87.89%，前11月133.41億。",
+        "FT、SLT與CP產線受AI及網通帶動，累計年增92.54%。\n• 12月9日參展SEMICON Japan，主推大封裝AI測試平台。"
+      ],
+      "eventDate": "2026-12-07",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6683457",
+          "publishedAt": "2026-12-07T12:35:03.000Z",
+          "retrievedAt": "2026-12-08T00:01:14.827751+08:00",
+          "verificationNote": "已讀完整原文核對穎崴11月營收11.75億元、月增6.17%、年增87.89%、前11月133.41億元及參展SEMICON Japan資訊。"
+        }
+      ],
+      "why": "AI晶片大封裝與高腳數升級，推升台灣高階測試介面需求"
+    },
+    {
+      "eventId": "samsung-sk-hynix-ddr5-ic-substrate-hike-20261207",
+      "category": "台股電子股",
+      "title": "三星今年二度調漲DDR5載板採購價約15%，SK海力士同步協商漲幅",
+      "points": [
+        "三星下半年調漲PC與伺服器DDR5載板採購價約15%。",
+        "載板廠擴產集中高階FC-BGA，通用DRAM基板出現缺口。\n• 部分基板廠洽談LTA長約，模組基板廠也展開漲價談判。"
+      ],
+      "eventDate": "2026-12-07",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6682739",
+          "publishedAt": "2026-12-07T13:00:06.000Z",
+          "retrievedAt": "2026-12-08T00:02:35.704016+08:00",
+          "verificationNote": "已讀完整原文核對三星下半年調漲DDR5載板採購價約15%、SK海力士協商及模組基板漲價談判。"
+        }
+      ],
+      "why": "通用IC載板供給吃緊，提升台系基板與模組載板廠議價空間"
+    },
+    {
+      "eventId": "netherlands-lobbies-us-match-act-asml-20261207",
+      "category": "半導體科技",
+      "title": "荷蘭貿易部長取消卡達行程赴華府，力阻美MATCH法案擴大管制ASML",
+      "points": [
+        "荷蘭貿易部長9至10日赴華府遊說，反對納入國防支出法案。",
+        "美擬限制ASML較不先進機型銷中與維修，中國占營收約兩成。\n• 荷蘭首相批評美方單邊域外管轄，歐盟多國表態支持荷方立場。"
+      ],
+      "eventDate": "2026-12-07",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6683456",
+          "publishedAt": "2026-12-07T13:21:16.000Z",
+          "retrievedAt": "2026-12-08T00:02:35.611135+08:00",
+          "verificationNote": "已讀完整原文並經外電交叉查證荷蘭貿易部長Sjoerd Sjoerdsma赴華府反對美國MATCH法案及ASML對中營收比重。"
+        }
+      ],
+      "why": "美歐設備管制角力升溫，牽動ASML中國營收與設備維修業務"
+    },
+    {
+      "eventId": "ormat-oriah-1gw-geothermal-data-center-20261207",
+      "category": "電力相關",
+      "title": "Ormat簽約評估愛達荷與奧勒岡1GW地熱電廠，可為鄰地AI機房供電",
+      "points": [
+        "Ormat獲18.5萬英畝獨家評估權，潛在總容量最高1GW。",
+        "Oriah主導鄰地機房規畫，Ormat保留另找電力買家權利。\n• 目前屬共同開發協議非購電合約，尚未公布商轉時程與客戶。"
+      ],
+      "eventDate": "2026-12-07",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6683482",
+          "publishedAt": "2026-12-07T13:00:31.000Z",
+          "retrievedAt": "2026-12-08T00:01:14.706488+08:00",
+          "verificationNote": "已讀完整原文並經Ormat公告與外電報導交叉查證與Oriah Geothermal簽署18.5萬英畝最高1GW地熱開發協議。"
+        }
+      ],
+      "why": "全天候地熱基載電力結合AI機房開發，緩解電網併網瓶頸"
+    },
+    {
+      "eventId": "pqc-crypto-upgrade-coinbase-binance-20261207",
+      "category": "其他科技",
+      "title": "AI破密疑慮升溫！Coinbase喊紅色警戒，幣安遷移150億美元比特幣",
+      "points": [
+        "NSA預警現行密碼風險，比特幣上週跌約兩成並下探41,185元。",
+        "幣安將150億美元比特幣移入新錢包，Coinbase加速升級。\n• Solana擬2027年3月前全鏈防護，比特幣研究員拚1月提草案。"
+      ],
+      "eventDate": "2026-12-07",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6683508",
+          "publishedAt": "2026-12-07T15:01:17.000Z",
+          "retrievedAt": "2026-12-08T00:02:35.079332+08:00",
+          "verificationNote": "已讀完整原文並經外媒報導交叉查證Coinbase紅色警戒、幣安遷移約150億美元比特幣及後量子密碼升級時程。"
+        }
+      ],
+      "why": "後量子密碼升級時間表提前，帶動硬體安全晶片與資安需求"
+    }
+  ],
+  "taiwanStockNews": [
+    {
+      "eventId": "taiex-drop-2077-nov-pe-down-20pct-20261207",
+      "category": "台股大盤",
+      "title": "台股7日重挫2,077點失守3萬9，11月底上市本益比已下滑近兩成",
+      "points": [
+        "加權指數收38,886.28點跌5.07%，台積電開盤跌45元。",
+        "上市本益比11月底降至20.03倍，較10月底減近兩成。\n• 電子與半導體11月底本益比各降至22.13倍與22.89倍。"
+      ],
+      "eventDate": "2026-12-07",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6683492",
+          "publishedAt": "2026-12-07T13:30:24.000Z",
+          "retrievedAt": "2026-12-08T00:01:14.408369+08:00",
+          "verificationNote": "已讀完整原文並經台股7日收盤數據核對大盤收38,886.28點跌2,077.18點及證交所11月底上市與半導體本益比。"
+        }
+      ],
+      "why": "估值已先修正兩成再遇急跌，電子與半導體本益比仍受檢視"
+    },
+    {
+      "eventId": "iif-nov-foreign-outflow-taiwan-32b-20261207",
+      "category": "法人觀點",
+      "title": "IIF：11月外資淨流出台股近320億美元，高科技權重集中賣壓",
+      "points": [
+        "11月新興市場股債淨撤出228億美元，連四月流出為2022來首見。",
+        "台股單月淨流出近320億美元，印度吸金近170億美元創新高。\n• MSCI台灣資訊科技占86%，台積電占57%成外資降AI曝險通道。"
+      ],
+      "eventDate": "2026-12-07",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6683594",
+          "publishedAt": "2026-12-07T15:30:26.000Z",
+          "retrievedAt": "2026-12-08T00:01:13.995790+08:00",
+          "verificationNote": "已讀完整原文並經IIF資金流向報告交叉查證11月新興市場淨撤出228億美元、台灣單月淨流出近320億美元及MSCI權重。"
+        }
+      ],
+      "why": "外資藉高流動性權值股快速降科技曝險，放大台股籌碼波動"
+    },
+    {
+      "eventId": "taiwan-investment-forum-20x-pe-60k-etf-20261207",
+      "category": "市場展望",
+      "title": "張錫估AI進入檢驗期、台股明年20倍本益比上看6萬點，市值型ETF吸金",
+      "points": [
+        "張錫推算明年企業獲利若增25%至30%，20倍本益比可挑戰6萬點。",
+        "AI下半年起進入基本面檢驗期，估2030年CPU需求達現況7倍。\n• 陳慧明稱CSP訂單多已付頭期款，市值型ETF獲定期定額承接。"
+      ],
+      "eventDate": "2026-12-07",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6683535",
+          "publishedAt": "2026-12-07T14:32:18.000Z",
+          "retrievedAt": "2026-12-08T00:01:14.134745+08:00",
+          "verificationNote": "已讀完整原文並經2026台灣投資趨勢論壇報導交叉查證張錫、陳慧明對台股本益比、AI訂單與ETF資金動向看法。"
+        }
+      ],
+      "why": "基本面檢驗淘汰無獲利題材股，內資定期定額支撐市值型ETF"
+    },
+    {
+      "eventId": "global-air-freight-up-31pct-taiwan-ai-servers-20261207",
+      "category": "臺灣經濟",
+      "title": "11月全球空運價年漲逾三成，台灣輸美AI伺服器與半導體設備持續搶艙",
+      "points": [
+        "WorldACD統計11月全球空運價年增31%，貨運噸數僅增2%。",
+        "Xeneta現貨均價每公斤3.50美元，年增32%、月增8%。\n• 台灣與日韓輸美AI伺服器及半導體設備，持續推升貨機艙位緊張。"
+      ],
+      "eventDate": "2026-12-07",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6683490",
+          "publishedAt": "2026-12-07T13:30:23.000Z",
+          "retrievedAt": "2026-12-08T00:01:14.530336+08:00",
+          "verificationNote": "已讀完整原文並經WorldACD與Xeneta報導交叉查證11月全球空運均價年增31%至32%及台灣輸美AI伺服器貨運需求。"
+        }
+      ],
+      "why": "高價值AI硬體空運需求強勁，支撐航空貨運運價與承攬動能"
+    },
+    {
+      "eventId": "us-nov-payrolls-minus-6k-fed-hike-test-20261207",
+      "category": "全球總經",
+      "title": "美11月非農意外減6千人但失業率降至4%，市場料難阻Fed本周升息",
+      "points": [
+        "11月平均時薪年增3%低於物價漲幅，本土出生勞動力連4月減少。",
+        "布魯金斯研究估維持失業率穩定僅需月增1.5萬人，明後年恐轉負。\n• Fed於8至9日召開利率會議，通膨高於2%目標下仍預料升息1碼。"
+      ],
+      "eventDate": "2026-12-07",
+      "sources": [
+        {
+          "name": "鉅亨網",
+          "url": "https://news.cnyes.com/news/id/6683346",
+          "publishedAt": "2026-12-07T14:00:09.000Z",
+          "retrievedAt": "2026-12-08T00:02:35.384077+08:00",
+          "verificationNote": "已讀完整原文並經BLS 11月非農報告及Glassdoor經濟學家評論交叉查證就業減6千人、失業率4.0%及Fed會議預期。"
+        }
+      ],
+      "why": "勞動力供給萎縮掩蓋就業放緩，Fed維持緊縮基調牽動資金成本"
+    }
+  ],
+  "publishedAt": "2026-12-07T16:04:33.282982+00:00"
+}
