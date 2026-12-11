@@ -1,6 +1,6 @@
 {
   "schema_version": "macro-brief-v2",
-  "updated_at": "2026-12-10T04:54:30Z",
+  "updated_at": "2026-12-11T06:58:06Z",
   "status": "ok",
   "warnings": [],
   "fed": {
@@ -37,17 +37,15 @@
   "indicators": {
     "cpi_yoy": {
       "actual": 3.7,
-      "consensus": 3.6,
-      "previous": 3.4,
+      "consensus": null,
+      "previous": 3.7,
       "unit": "%",
-      "period": "2026-09",
+      "period": "2026-11",
       "release_date": null,
       "source": "FRED (CPIAUCSL)",
       "seasonal_adjustment": "SA",
-      "updated_at": "2026-12-10T04:54:30Z",
-      "status": "ok",
-      "consensus_source": "Dow Jones / Wall Street Consensus",
-      "consensus_updated_at": "2026-11-16T14:30:00Z"
+      "updated_at": "2026-12-11T06:58:06Z",
+      "status": "ok"
     },
     "core_pce_yoy": {
       "actual": 3.3,
@@ -58,7 +56,7 @@
       "release_date": null,
       "source": "FRED (PCEPILFE)",
       "seasonal_adjustment": "SA",
-      "updated_at": "2026-12-10T04:54:30Z",
+      "updated_at": "2026-12-11T06:58:06Z",
       "status": "ok"
     },
     "nfp": {
@@ -70,7 +68,7 @@
       "release_date": null,
       "source": "FRED (PAYEMS)",
       "seasonal_adjustment": "SA",
-      "updated_at": "2026-12-10T04:54:30Z",
+      "updated_at": "2026-12-11T06:58:06Z",
       "status": "ok"
     },
     "unemployment": {
@@ -82,7 +80,7 @@
       "release_date": null,
       "source": "FRED (UNRATE)",
       "seasonal_adjustment": "SA",
-      "updated_at": "2026-12-10T04:54:30Z",
+      "updated_at": "2026-12-11T06:58:06Z",
       "status": "ok"
     },
     "ppi_yoy": {
@@ -94,7 +92,7 @@
       "release_date": null,
       "source": "FRED (PPIFID)",
       "seasonal_adjustment": "NSA",
-      "updated_at": "2026-12-10T04:54:30Z",
+      "updated_at": "2026-12-11T06:58:06Z",
       "status": "ok",
       "consensus_source": "Wall Street Consensus (BLS Release)",
       "consensus_updated_at": "2026-11-16T14:30:00Z"
@@ -108,7 +106,7 @@
       "release_date": null,
       "source": "FRED (A191RL1Q225SBEA)",
       "seasonal_adjustment": "SAAR",
-      "updated_at": "2026-12-10T04:54:30Z",
+      "updated_at": "2026-12-11T06:58:06Z",
       "status": "ok",
       "consensus_source": "Wall Street Consensus (BEA Q3 Advance)",
       "consensus_updated_at": "2026-11-16T14:30:00Z"
