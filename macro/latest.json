@@ -1,8 +1,15 @@
 {
   "schema_version": "macro-brief-v2",
-  "updated_at": "2026-12-18T18:39:04Z",
-  "status": "ok",
-  "warnings": [],
+  "updated_at": "2026-12-19T01:01:26Z",
+  "status": "stale",
+  "warnings": [
+    "DFEDTARL/DFEDTARU failed: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL",
+    "core_pce_yoy (PCEPILFE) failed: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE",
+    "nfp (PAYEMS) failed: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS",
+    "unemployment (UNRATE) failed: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE",
+    "ppi_yoy (PPIFID) failed: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=PPIFID",
+    "gdp_qoq (A191RL1Q225SBEA) failed: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA"
+  ],
   "fed": {
     "current_rate": "4.00% - 4.25%",
     "previous_rate": "3.75% - 4.00%",
@@ -44,7 +51,7 @@
       "release_date": null,
       "source": "FRED (CPIAUCSL)",
       "seasonal_adjustment": "SA",
-      "updated_at": "2026-12-18T18:39:04Z",
+      "updated_at": "2026-12-19T01:01:26Z",
       "status": "ok"
     },
     "core_pce_yoy": {
@@ -57,7 +64,8 @@
       "source": "FRED (PCEPILFE)",
       "seasonal_adjustment": "SA",
       "updated_at": "2026-12-18T18:39:04Z",
-      "status": "ok"
+      "status": "stale",
+      "last_error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE"
     },
     "nfp": {
       "actual": -6,
@@ -69,7 +77,8 @@
       "source": "FRED (PAYEMS)",
       "seasonal_adjustment": "SA",
       "updated_at": "2026-12-18T18:39:04Z",
-      "status": "ok"
+      "status": "stale",
+      "last_error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS"
     },
     "unemployment": {
       "actual": 4.0,
@@ -81,7 +90,8 @@
       "source": "FRED (UNRATE)",
       "seasonal_adjustment": "SA",
       "updated_at": "2026-12-18T18:39:04Z",
-      "status": "ok"
+      "status": "stale",
+      "last_error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE"
     },
     "ppi_yoy": {
       "actual": 5.7,
@@ -93,7 +103,8 @@
       "source": "FRED (PPIFID)",
       "seasonal_adjustment": "NSA",
       "updated_at": "2026-12-18T18:39:04Z",
-      "status": "ok"
+      "status": "stale",
+      "last_error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=PPIFID"
     },
     "gdp_qoq": {
       "actual": 4.3,
@@ -105,9 +116,10 @@
       "source": "FRED (A191RL1Q225SBEA)",
       "seasonal_adjustment": "SAAR",
       "updated_at": "2026-12-18T18:39:04Z",
-      "status": "ok",
+      "status": "stale",
       "consensus_source": "Wall Street Consensus (BEA Q3 Advance)",
-      "consensus_updated_at": "2026-11-16T14:30:00Z"
+      "consensus_updated_at": "2026-11-16T14:30:00Z",
+      "last_error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA"
     }
   }
 }
